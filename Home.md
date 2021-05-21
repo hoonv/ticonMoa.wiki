@@ -1,6 +1,6 @@
 Welcome to the ticonMoa wiki!
 
-Trouble Shooting
+### Trouble Shooting
 
 ViewController가 modal 형태일때 살짝 내렸다가 다시 돌아오면 viewdidAppear가 계속해서 불리는 현상이 있어서 이를 oneflag로 한번만 실행하게 구현했었음
 ``` swift
